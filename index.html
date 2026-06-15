@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name · Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name — designer, developer, and maker of things on the web." />
+  <meta name="author" content="Your Name" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Your Name · Portfolio" />
+  <meta property="og:description" content="Personal portfolio of Your Name — designer, developer, and maker of things on the web." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Animated gradient background -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__brand">
+        <span class="nav__brand-mark">YN</span>
+        <span class="nav__brand-text">Your Name</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow reveal">👋 Hi there, I'm</p>
+        <h1 class="hero__title reveal">
+          Your Name
+        </h1>
+        <h2 class="hero__subtitle reveal">
+          I build <span class="grad-text">delightful digital experiences</span> for the web.
+        </h2>
+        <p class="hero__lede reveal">
+          Full-stack developer &amp; designer focused on clean interfaces, thoughtful
+          interactions, and products people love to use. Currently crafting things that matter.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="hero__socials reveal" aria-label="Social links">
+          <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.8c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.5 18.3 4.8 18.3 4.8c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33 0-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.66l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a></li>
+          <li><a href="mailto:you@example.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a></li>
+        </ul>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about">
+        <span class="hero__scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__kicker reveal">01 — About</p>
+        <h2 class="section__title reveal">A little about me</h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a developer and designer who loves turning ideas into clean, accessible,
+              and performant products. I care deeply about the details — from pixel-perfect
+              layouts to the milliseconds that make an interaction feel right.
+            </p>
+            <p>
+              Over the years I've worked across the stack, shipping web apps, design systems,
+              and the occasional weekend side project. When I'm not coding, you'll find me
+              sketching ideas, reading, or chasing good coffee.
+            </p>
+            <div class="about__facts">
+              <div class="fact"><span class="fact__num" data-count="5">0</span><span class="fact__label">Years experience</span></div>
+              <div class="fact"><span class="fact__num" data-count="40">0</span><span class="fact__label">Projects shipped</span></div>
+              <div class="fact"><span class="fact__num" data-count="20">0</span><span class="fact__label">Happy clients</span></div>
+            </div>
+          </div>
+          <aside class="about__card reveal">
+            <div class="about__avatar" aria-hidden="true">YN</div>
+            <ul class="about__meta">
+              <li><span>📍</span> Based in Your City</li>
+              <li><span>💼</span> Open to opportunities</li>
+              <li><span>🛠️</span> Web · Product · Design</li>
+              <li><span>✉️</span> you@example.com</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block" download>Download résumé</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section__kicker reveal">02 — Skills</p>
+        <h2 class="section__title reveal">Tools &amp; technologies</h2>
+        <div class="skills reveal">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li>
+              <li>React</li><li>Next.js</li><li>Tailwind</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul class="chips">
+              <li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>REST</li><li>GraphQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Design &amp; Tools</h3>
+            <ul class="chips">
+              <li>Figma</li><li>Git</li><li>Docker</li><li>Vite</li><li>Accessibility</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section__kicker reveal">03 — Projects</p>
+        <h2 class="section__title reveal">Selected work</h2>
+        <div class="projects">
+          <article class="card reveal">
+            <div class="card__thumb card__thumb--a"><span>01</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Project One</h3>
+              <p class="card__desc">A modern web app that does something genuinely useful. Built with performance and accessibility in mind.</p>
+              <ul class="card__tags"><li>React</li><li>Node</li><li>Postgres</li></ul>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="#" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__thumb card__thumb--b"><span>02</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Project Two</h3>
+              <p class="card__desc">A design system and component library used across multiple products to keep things consistent.</p>
+              <ul class="card__tags"><li>TypeScript</li><li>Storybook</li><li>Figma</li></ul>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="#" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__thumb card__thumb--c"><span>03</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Project Three</h3>
+              <p class="card__desc">An experimental side project exploring data visualization and playful interactions.</p>
+              <ul class="card__tags"><li>D3</li><li>Canvas</li><li>Vite</li></ul>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="#" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section__kicker reveal">04 — Experience</p>
+        <h2 class="section__title reveal">Where I've worked</h2>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2023 — Present</span>
+              <h3>Senior Developer · Company Inc.</h3>
+              <p>Leading frontend architecture, mentoring engineers, and shipping features that improve the product for thousands of users.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2021 — 2023</span>
+              <h3>Full-Stack Developer · Studio Co.</h3>
+              <p>Built client web apps end to end, collaborating closely with designers to deliver polished, responsive experiences.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2019 — 2021</span>
+              <h3>Frontend Developer · Startup</h3>
+              <p>Helped take an early-stage product from prototype to launch, owning the UI and contributing to the design system.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact">
+        <p class="section__kicker reveal">05 — Contact</p>
+        <h2 class="section__title reveal">Let's build something together</h2>
+        <p class="contact__lede reveal">
+          Have a project in mind, a role to fill, or just want to say hi? My inbox is always open.
+        </p>
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="field field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Send message</button>
+          <p class="contact__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+        <a href="mailto:you@example.com" class="contact__email">you@example.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Your Name. Built with care.</p>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
